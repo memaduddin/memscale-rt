@@ -1,0 +1,406 @@
+{
+ "setup_s": 401.0992390241008,
+ "store_build_s": 24.805146432016045,
+ "latency": {
+  "instants": 1460,
+  "tau_s": 59.178082191780824,
+  "L_s": 59.178082191780824,
+  "lag_p50_s": 0.029482700512744486,
+  "lag_p90_s": 0.0319773546885699,
+  "lag_p99_s": 0.033320968181360516,
+  "lag_max_s": 1.2371333029586822,
+  "service_mean_s": 0.03085991501734809,
+  "service_p99_s": 0.033320968181360516,
+  "lag_growth_s": 0.001101386034861207,
+  "utilization": 0.0005214754158024098,
+  "sustainable_sypd_mean": 1917.6359415932773,
+  "sustainable_sypd_p99": 1776.0012815259245,
+  "real_time": true,
+  "verdict": "real time",
+  "stage_mean_s": {
+   "read": 2.4203235468482727e-05,
+   "pack": 0.025620236362758002,
+   "wait": 1.0380778168264317e-06,
+   "exchange": 0.0005090601094807052,
+   "standardize": 0.0022702564078714853,
+   "compute": 0.002005269024074588,
+   "combine": 0.0001972737457373575,
+   "checkpoint": 0.0
+  },
+  "note": "unpaced: service measured, lag from queue model"
+ },
+ "resumed_from_instant": null,
+ "alarms": [
+  {
+   "member": 0,
+   "instant": 141,
+   "update": 70,
+   "detector": "regional_means",
+   "region": 31,
+   "Z": 101.71561271321143
+  },
+  {
+   "member": 3,
+   "instant": 395,
+   "update": 197,
+   "detector": "regional_full",
+   "region": 40,
+   "Z": 96.86068670573287
+  },
+  {
+   "member": 2,
+   "instant": 471,
+   "update": 235,
+   "detector": "regional_full",
+   "region": 40,
+   "Z": 98.33255828231196
+  },
+  {
+   "member": 3,
+   "instant": 527,
+   "update": 263,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 101.97801320579671
+  },
+  {
+   "member": 3,
+   "instant": 607,
+   "update": 303,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 96.29829197175583
+  },
+  {
+   "member": 0,
+   "instant": 643,
+   "update": 321,
+   "detector": "regional_full",
+   "region": 54,
+   "Z": 96.89144096579817
+  },
+  {
+   "member": 2,
+   "instant": 643,
+   "update": 321,
+   "detector": "regional_full",
+   "region": 41,
+   "Z": 96.54384940487603
+  },
+  {
+   "member": 2,
+   "instant": 653,
+   "update": 326,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 100.26358271805749
+  },
+  {
+   "member": 1,
+   "instant": 693,
+   "update": 346,
+   "detector": "regional_full",
+   "region": 40,
+   "Z": 97.28302234676178
+  },
+  {
+   "member": 3,
+   "instant": 729,
+   "update": 364,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 101.39383014925166
+  },
+  {
+   "member": 1,
+   "instant": 767,
+   "update": 383,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 100.15851469342269
+  },
+  {
+   "member": 3,
+   "instant": 807,
+   "update": 403,
+   "detector": "global_full",
+   "region": null,
+   "Z": 38.78981508262648
+  },
+  {
+   "member": 3,
+   "instant": 823,
+   "update": 411,
+   "detector": "global_means",
+   "region": null,
+   "Z": 96.28193826736187
+  },
+  {
+   "member": 0,
+   "instant": 833,
+   "update": 416,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 100.62393049180176
+  },
+  {
+   "member": 2,
+   "instant": 857,
+   "update": 428,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 102.196588306855
+  },
+  {
+   "member": 0,
+   "instant": 915,
+   "update": 457,
+   "detector": "regional_full",
+   "region": 41,
+   "Z": 96.4073651504618
+  },
+  {
+   "member": 1,
+   "instant": 919,
+   "update": 459,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 96.71059242210839
+  },
+  {
+   "member": 2,
+   "instant": 925,
+   "update": 462,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 97.13882527384796
+  },
+  {
+   "member": 2,
+   "instant": 929,
+   "update": 464,
+   "detector": "global_means",
+   "region": null,
+   "Z": 97.89107167679471
+  },
+  {
+   "member": 3,
+   "instant": 949,
+   "update": 474,
+   "detector": "global_full",
+   "region": null,
+   "Z": 37.77038424059949
+  },
+  {
+   "member": 3,
+   "instant": 953,
+   "update": 476,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 100.29186321421763
+  },
+  {
+   "member": 2,
+   "instant": 959,
+   "update": 479,
+   "detector": "global_full",
+   "region": null,
+   "Z": 39.24198840794213
+  },
+  {
+   "member": 0,
+   "instant": 973,
+   "update": 486,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 100.47338743168886
+  },
+  {
+   "member": 1,
+   "instant": 987,
+   "update": 493,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 100.55765937890081
+  },
+  {
+   "member": 3,
+   "instant": 999,
+   "update": 499,
+   "detector": "global_full",
+   "region": null,
+   "Z": 38.258903645477524
+  },
+  {
+   "member": 2,
+   "instant": 1033,
+   "update": 516,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 100.77912599593438
+  },
+  {
+   "member": 3,
+   "instant": 1045,
+   "update": 522,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 97.57437483812735
+  },
+  {
+   "member": 2,
+   "instant": 1091,
+   "update": 545,
+   "detector": "global_full",
+   "region": null,
+   "Z": 39.55170332847339
+  },
+  {
+   "member": 1,
+   "instant": 1109,
+   "update": 554,
+   "detector": "global_full",
+   "region": null,
+   "Z": 37.86420642721564
+  },
+  {
+   "member": 2,
+   "instant": 1145,
+   "update": 572,
+   "detector": "global_full",
+   "region": null,
+   "Z": 37.74919148277638
+  },
+  {
+   "member": 1,
+   "instant": 1173,
+   "update": 586,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 100.12440656358595
+  },
+  {
+   "member": 1,
+   "instant": 1193,
+   "update": 596,
+   "detector": "global_means",
+   "region": null,
+   "Z": 96.76830752998804
+  },
+  {
+   "member": 0,
+   "instant": 1195,
+   "update": 597,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 102.62654018014042
+  },
+  {
+   "member": 3,
+   "instant": 1215,
+   "update": 607,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 100.56901762759912
+  },
+  {
+   "member": 0,
+   "instant": 1225,
+   "update": 612,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 98.72093676228607
+  },
+  {
+   "member": 3,
+   "instant": 1241,
+   "update": 620,
+   "detector": "regional_full",
+   "region": 26,
+   "Z": 96.4276270923178
+  },
+  {
+   "member": 1,
+   "instant": 1245,
+   "update": 622,
+   "detector": "global_full",
+   "region": null,
+   "Z": 38.14436577207898
+  },
+  {
+   "member": 0,
+   "instant": 1261,
+   "update": 630,
+   "detector": "global_full",
+   "region": null,
+   "Z": 40.200711803632736
+  },
+  {
+   "member": 0,
+   "instant": 1271,
+   "update": 635,
+   "detector": "global_means",
+   "region": null,
+   "Z": 96.66538043420775
+  },
+  {
+   "member": 2,
+   "instant": 1271,
+   "update": 635,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 100.26297934057197
+  },
+  {
+   "member": 1,
+   "instant": 1313,
+   "update": 656,
+   "detector": "global_full",
+   "region": null,
+   "Z": 39.763726022019696
+  },
+  {
+   "member": 2,
+   "instant": 1393,
+   "update": 696,
+   "detector": "regional_full",
+   "region": 26,
+   "Z": 96.71708672496094
+  },
+  {
+   "member": 0,
+   "instant": 1403,
+   "update": 701,
+   "detector": "global_full",
+   "region": null,
+   "Z": 39.023093883322204
+  },
+  {
+   "member": 2,
+   "instant": 1405,
+   "update": 702,
+   "detector": "regional_means",
+   "region": 26,
+   "Z": 100.57651110195282
+  }
+ ],
+ "memory": {
+  "per_rank": [
+   {
+    "block_bytes": 5134775040,
+    "rss_bytes": 14579531776,
+    "gpu_pool_bytes": 6270344704
+   }
+  ],
+  "max_block_bytes": 5134775040,
+  "max_rss_bytes": 14579531776
+ },
+ "layout": {
+  "R": 72,
+  "nparts": 1,
+  "processes": 1,
+  "virtual": false,
+  "values_held": 842400,
+  "D": 842400
+ }
+}

@@ -1,0 +1,18 @@
+[
+ {
+  "member": 0,
+  "instant": 141,
+  "update": 70,
+  "detector": "regional_means",
+  "region": 31,
+  "Z": 101.71561271321143
+ },
+ {
+  "member": 3,
+  "instant": 395,
+  "update": 197,
+  "detector": "regional_full",
+  "region": 40,
+  "Z": 96.86068670573287
+ }
+]

@@ -1,0 +1,13 @@
+# Core (all scripts): Python 3.11
+numpy
+scipy
+pandas
+matplotlib
+netCDF4
+cftime
+psutil
+# Multi-node and GPU runs (see slurm/setup_msrt.sh): build mpi4py against the system MPI
+# mpi4py
+# cupy-cuda12x
+# Spark baseline (see slurm/setup_spark.sh): Java 17 and
+# pyspark==4.0.1

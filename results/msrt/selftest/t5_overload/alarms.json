@@ -1,0 +1,26 @@
+[
+ {
+  "member": 0,
+  "instant": 215,
+  "update": 107,
+  "detector": "regional_full",
+  "region": 41,
+  "Z": 32.776671355603305
+ },
+ {
+  "member": 3,
+  "instant": 231,
+  "update": 115,
+  "detector": "regional_full",
+  "region": 65,
+  "Z": 32.943015150918846
+ },
+ {
+  "member": 1,
+  "instant": 235,
+  "update": 117,
+  "detector": "regional_full",
+  "region": 3,
+  "Z": 32.94166188537122
+ }
+]

@@ -1,0 +1,112 @@
+{
+ "setup_s": 236.04663205402903,
+ "store_build_s": 106.8982485269662,
+ "latency": {
+  "instants": 1460,
+  "tau_s": 59.178082191780824,
+  "L_s": 59.178082191780824,
+  "lag_p50_s": 0.06051842000124452,
+  "lag_p90_s": 0.14271442649987875,
+  "lag_p99_s": 0.36432432304959705,
+  "lag_max_s": 1.8151835850003408,
+  "service_mean_s": 0.08685285550822104,
+  "service_p99_s": 0.3643243230499586,
+  "lag_growth_s": 0.0021253910063023795,
+  "utilization": 0.0014676524194676241,
+  "sustainable_sypd_mean": 681.3602367532906,
+  "sustainable_sypd_p99": 162.43242201445312,
+  "real_time": true,
+  "verdict": "real time",
+  "stage_mean_s": {
+   "read": 0.07517543153561612,
+   "pack": 0.005811717660274036,
+   "wait": 1.9665637022290083e-06,
+   "exchange": 0.08066373693767367,
+   "standardize": 0.003952372716484617,
+   "compute": 0.0013212668753312007,
+   "combine": 0.002631323588350712,
+   "checkpoint": 0.0
+  },
+  "note": "unpaced: service measured, lag from queue model"
+ },
+ "resumed_from_instant": null,
+ "alarms": [],
+ "memory": {
+  "per_rank": [
+   {
+    "block_bytes": 356815600,
+    "rss_bytes": 4340797440
+   },
+   {
+    "block_bytes": 356815600,
+    "rss_bytes": 4325548032
+   },
+   {
+    "block_bytes": 356815600,
+    "rss_bytes": 4305674240
+   },
+   {
+    "block_bytes": 356815600,
+    "rss_bytes": 4322131968
+   },
+   {
+    "block_bytes": 356815600,
+    "rss_bytes": 4324626432
+   },
+   {
+    "block_bytes": 356815600,
+    "rss_bytes": 776220672
+   },
+   {
+    "block_bytes": 356815600,
+    "rss_bytes": 769851392
+   },
+   {
+    "block_bytes": 356815600,
+    "rss_bytes": 773120000
+   },
+   {
+    "block_bytes": 285452480,
+    "rss_bytes": 694448128
+   },
+   {
+    "block_bytes": 285452480,
+    "rss_bytes": 695377920
+   },
+   {
+    "block_bytes": 285452480,
+    "rss_bytes": 695525376
+   },
+   {
+    "block_bytes": 285452480,
+    "rss_bytes": 693489664
+   },
+   {
+    "block_bytes": 285452480,
+    "rss_bytes": 694566912
+   },
+   {
+    "block_bytes": 285452480,
+    "rss_bytes": 690176000
+   },
+   {
+    "block_bytes": 285452480,
+    "rss_bytes": 694890496
+   },
+   {
+    "block_bytes": 285452480,
+    "rss_bytes": 693338112
+   }
+  ],
+  "max_block_bytes": 356815600,
+  "max_rss_bytes": 4340797440
+ },
+ "layout": {
+  "R": 72,
+  "nparts": 16,
+  "processes": 16,
+  "virtual": false,
+  "values_held": 842400,
+  "D": 842400
+ }
+}

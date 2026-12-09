@@ -1,0 +1,94 @@
+{
+ "setup_s": 44.01258114492521,
+ "store_build_s": 13.041548650944605,
+ "latency": {
+  "instants": 200,
+  "tau_s": 0.041875200768753305,
+  "L_s": 0.041875200768753305,
+  "lag_p50_s": 7.259385746859039,
+  "lag_p90_s": 10.482017007466334,
+  "lag_p99_s": 11.202896150787938,
+  "lag_max_s": 11.282993716868077,
+  "service_mean_s": 0.08237949521000928,
+  "service_p99_s": 0.0859711078600003,
+  "lag_growth_s": 6.071178760686848,
+  "utilization": 1.9672620954089783,
+  "sustainable_sypd_mean": 718.3593689293517,
+  "sustainable_sypd_p99": 688.3484889848041,
+  "real_time": false,
+  "verdict": "p99 lag exceeds L",
+  "stage_mean_s": {
+   "read": 5.565811498627227e-05,
+   "pack": 0.06009111328500694,
+   "wait": 1.2758650052546727e-06,
+   "exchange": 0.013481644889996005,
+   "standardize": 0.006050766098778695,
+   "compute": 0.0012551046616863458,
+   "combine": 0.00023693538500424438,
+   "checkpoint": 0.0
+  },
+  "note": "measured"
+ },
+ "resumed_from_instant": null,
+ "alarms": [
+  {
+   "member": 8,
+   "instant": 79,
+   "update": 39,
+   "detector": "global_full",
+   "region": null,
+   "Z": 39.093864841892916
+  },
+  {
+   "member": 9,
+   "instant": 91,
+   "update": 45,
+   "detector": "global_full",
+   "region": null,
+   "Z": 37.78855110819848
+  },
+  {
+   "member": 11,
+   "instant": 105,
+   "update": 52,
+   "detector": "regional_full",
+   "region": 26,
+   "Z": 96.7845010399473
+  },
+  {
+   "member": 0,
+   "instant": 141,
+   "update": 70,
+   "detector": "regional_means",
+   "region": 31,
+   "Z": 101.71561158963539
+  },
+  {
+   "member": 5,
+   "instant": 161,
+   "update": 80,
+   "detector": "regional_full",
+   "region": 41,
+   "Z": 97.41632540142483
+  }
+ ],
+ "memory": {
+  "per_rank": [
+   {
+    "block_bytes": 5175210240,
+    "rss_bytes": 22905315328,
+    "gpu_pool_bytes": 6469164032
+   }
+  ],
+  "max_block_bytes": 5175210240,
+  "max_rss_bytes": 22905315328
+ },
+ "layout": {
+  "R": 72,
+  "nparts": 1,
+  "processes": 1,
+  "virtual": false,
+  "values_held": 842400,
+  "D": 842400
+ }
+}

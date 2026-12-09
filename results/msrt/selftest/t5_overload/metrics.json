@@ -1,0 +1,77 @@
+{
+ "setup_s": 2.0927817539777607,
+ "store_build_s": 0.12828689301386476,
+ "latency": {
+  "instants": 240,
+  "tau_s": 1.9726027397260273e-05,
+  "L_s": 1.9726027397260273e-05,
+  "lag_p50_s": 0.9800783675163984,
+  "lag_p90_s": 1.712130403914489,
+  "lag_p99_s": 1.8762217595241963,
+  "lag_max_s": 1.8948618513531983,
+  "service_mean_s": 0.007677320492803119,
+  "service_p99_s": 0.009031829871237277,
+  "lag_growth_s": 1.3793560423655435,
+  "utilization": 389.1974972046026,
+  "sustainable_sypd_mean": 7708.168787177192,
+  "sustainable_sypd_p99": 6552.169719254685,
+  "real_time": false,
+  "verdict": "p99 lag exceeds L",
+  "stage_mean_s": {
+   "read": 0.00497977809185007,
+   "pack": 0.0006488641656081502,
+   "wait": 3.130097563068072e-07,
+   "exchange": 4.535554035101086e-05,
+   "standardize": 0.0007415212574414908,
+   "compute": 0.0010123946927099799,
+   "combine": 9.596102560559909e-05,
+   "checkpoint": 0.0
+  },
+  "note": "measured"
+ },
+ "resumed_from_instant": null,
+ "alarms": [
+  {
+   "member": 0,
+   "instant": 215,
+   "update": 107,
+   "detector": "regional_full",
+   "region": 41,
+   "Z": 32.776671355603305
+  },
+  {
+   "member": 3,
+   "instant": 231,
+   "update": 115,
+   "detector": "regional_full",
+   "region": 65,
+   "Z": 32.943015150918846
+  },
+  {
+   "member": 1,
+   "instant": 235,
+   "update": 117,
+   "detector": "regional_full",
+   "region": 3,
+   "Z": 32.94166188537122
+  }
+ ],
+ "memory": {
+  "per_rank": [
+   {
+    "block_bytes": 18571392,
+    "rss_bytes": 196624384
+   }
+  ],
+  "max_block_bytes": 18571392,
+  "max_rss_bytes": 196624384
+ },
+ "layout": {
+  "R": 72,
+  "nparts": 1,
+  "processes": 1,
+  "virtual": false,
+  "values_held": 33696,
+  "D": 33696
+ }
+}

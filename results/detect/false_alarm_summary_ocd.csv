@@ -1,0 +1,16 @@
+mode,detector,target_per_year,calibration_rate,test_rate,p_false_within_horizon
+fixed:2001-2005,ocd_regional,1.0,1.000,3.400,0.260
+fixed:2001-2005,ocd_regional,0.2,0.200,1.900,0.200
+fixed:2001-2005,ocd_regional,0.1,0.000,0.900,0.100
+rolling:1,ocd_regional,1.0,1.000,1.000,0.100
+rolling:1,ocd_regional,0.2,0.200,0.100,0.040
+rolling:1,ocd_regional,0.1,0.100,0.100,0.040
+rolling:2,ocd_regional,1.0,1.000,0.600,0.100
+rolling:2,ocd_regional,0.2,0.200,0.200,0.040
+rolling:2,ocd_regional,0.1,0.100,0.000,0.000
+rolling:3,ocd_regional,1.0,0.800,1.100,0.140
+rolling:3,ocd_regional,0.2,0.200,0.200,0.040
+rolling:3,ocd_regional,0.1,0.100,0.100,0.000
+rolling:5,ocd_regional,1.0,1.000,1.600,0.220
+rolling:5,ocd_regional,0.2,0.200,0.300,0.040
+rolling:5,ocd_regional,0.1,0.100,0.100,0.000

@@ -1,0 +1,138 @@
+{
+ "setup_s": 45.93101376388222,
+ "store_build_s": 11.511985877994448,
+ "latency": {
+  "instants": 200,
+  "tau_s": 59.178082191780824,
+  "L_s": 59.178082191780824,
+  "lag_p50_s": 0.047121204499944724,
+  "lag_p90_s": 0.048057068200341745,
+  "lag_p99_s": 0.04855334663005124,
+  "lag_max_s": 0.04899865600009434,
+  "service_mean_s": 0.047206636964994005,
+  "service_p99_s": 0.04855334663005124,
+  "lag_growth_s": 0.0004951259998051682,
+  "utilization": 0.0007977047450103154,
+  "sustainable_sypd_mean": 1253.5966549717198,
+  "sustainable_sypd_p99": 1218.826019196658,
+  "real_time": true,
+  "verdict": "real time",
+  "stage_mean_s": {
+   "read": 2.720565499316763e-05,
+   "pack": 0.029419261600001505,
+   "wait": 3.176844998620254e-06,
+   "exchange": 0.01747039533999214,
+   "standardize": 0.00647098760586232,
+   "compute": 0.0022068566642701624,
+   "combine": 0.002692580215000362,
+   "checkpoint": 0.0
+  },
+  "note": "unpaced: service measured, lag from queue model"
+ },
+ "resumed_from_instant": null,
+ "alarms": [],
+ "memory": {
+  "per_rank": [
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 6919950336,
+    "gpu_pool_bytes": 467227136
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 6920470528,
+    "gpu_pool_bytes": 467227136
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 6914453504,
+    "gpu_pool_bytes": 468163072
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 6917734400,
+    "gpu_pool_bytes": 468163072
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 6923268096,
+    "gpu_pool_bytes": 468163072
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 6917173248,
+    "gpu_pool_bytes": 468163072
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 6916583424,
+    "gpu_pool_bytes": 468163072
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 6916550656,
+    "gpu_pool_bytes": 467227136
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 6921412608,
+    "gpu_pool_bytes": 467227136
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 6922051584,
+    "gpu_pool_bytes": 467227136
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 5523238912,
+    "gpu_pool_bytes": 468163072
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 5524230144,
+    "gpu_pool_bytes": 466852864
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 5524611072,
+    "gpu_pool_bytes": 468163072
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 5524213760,
+    "gpu_pool_bytes": 468163072
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 5372153856,
+    "gpu_pool_bytes": 468163072
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 5374033920,
+    "gpu_pool_bytes": 468163072
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 5372977152,
+    "gpu_pool_bytes": 468163072
+   },
+   {
+    "block_bytes": 297408320,
+    "rss_bytes": 5369647104,
+    "gpu_pool_bytes": 468163072
+   }
+  ],
+  "max_block_bytes": 297408320,
+  "max_rss_bytes": 6923268096
+ },
+ "layout": {
+  "R": 288,
+  "nparts": 18,
+  "processes": 18,
+  "virtual": false,
+  "values_held": 842400,
+  "D": 842400
+ }
+}

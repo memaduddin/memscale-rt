@@ -1,0 +1,88 @@
+{
+ "setup_s": 18.393291478045285,
+ "store_build_s": 1.943560449872166,
+ "latency": {
+  "instants": 200,
+  "tau_s": 0.018536834912505355,
+  "L_s": 0.018536834912505355,
+  "lag_p50_s": 4.340397740405706,
+  "lag_p90_s": 5.71425909327022,
+  "lag_p99_s": 6.024229299477233,
+  "lag_max_s": 6.0576634481112706,
+  "service_mean_s": 0.03579396954498634,
+  "service_p99_s": 0.039460196019722386,
+  "lag_growth_s": 2.5886587461241106,
+  "utilization": 1.9309644669079373,
+  "sustainable_sypd_mean": 1653.297551069462,
+  "sustainable_sypd_p99": 1499.6905276953855,
+  "real_time": false,
+  "verdict": "p99 lag exceeds L",
+  "stage_mean_s": {
+   "read": 3.534831501383451e-05,
+   "pack": 0.025327723694988435,
+   "wait": 1.9723199966392713e-06,
+   "exchange": 0.006579673210021611,
+   "standardize": 0.004020306238671765,
+   "compute": 0.0011498375271912665,
+   "combine": 0.0019499019849831712,
+   "checkpoint": 0.0
+  },
+  "note": "measured"
+ },
+ "resumed_from_instant": null,
+ "alarms": [],
+ "memory": {
+  "per_rank": [
+   {
+    "block_bytes": 669168720,
+    "rss_bytes": 10580852736,
+    "gpu_pool_bytes": 1053349376
+   },
+   {
+    "block_bytes": 669168720,
+    "rss_bytes": 10581192704,
+    "gpu_pool_bytes": 1053349376
+   },
+   {
+    "block_bytes": 669168720,
+    "rss_bytes": 10578006016,
+    "gpu_pool_bytes": 1051243008
+   },
+   {
+    "block_bytes": 669168720,
+    "rss_bytes": 10581143552,
+    "gpu_pool_bytes": 1051243008
+   },
+   {
+    "block_bytes": 669168720,
+    "rss_bytes": 10577231872,
+    "gpu_pool_bytes": 1053349376
+   },
+   {
+    "block_bytes": 669168720,
+    "rss_bytes": 10559434752,
+    "gpu_pool_bytes": 1053349376
+   },
+   {
+    "block_bytes": 669168720,
+    "rss_bytes": 10563276800,
+    "gpu_pool_bytes": 1053349376
+   },
+   {
+    "block_bytes": 669168720,
+    "rss_bytes": 10565951488,
+    "gpu_pool_bytes": 1053349376
+   }
+  ],
+  "max_block_bytes": 669168720,
+  "max_rss_bytes": 10581192704
+ },
+ "layout": {
+  "R": 288,
+  "nparts": 8,
+  "processes": 8,
+  "virtual": false,
+  "values_held": 842400,
+  "D": 842400
+ }
+}

@@ -1,0 +1,408 @@
+{
+ "setup_s": 13.212659791810438,
+ "store_build_s": 1.2760052178055048,
+ "latency": {
+  "instants": 200,
+  "tau_s": 0.010636845030001325,
+  "L_s": 0.010636845030001325,
+  "lag_p50_s": 0.2844476160149725,
+  "lag_p90_s": 0.5642973621269448,
+  "lag_p99_s": 0.6400072018397167,
+  "lag_max_s": 0.6513664170297488,
+  "service_mean_s": 0.013829583715003082,
+  "service_p99_s": 0.017537475499968876,
+  "lag_growth_s": 0.4843585464998341,
+  "utilization": 1.3001584281802177,
+  "sustainable_sypd_mean": 4279.093529589125,
+  "sustainable_sypd_p99": 3374.378609503166,
+  "real_time": false,
+  "verdict": "p99 lag exceeds L",
+  "stage_mean_s": {
+   "read": 1.8457425011320083e-05,
+   "pack": 0.004790157665003108,
+   "wait": 1.5643500103124098e-06,
+   "exchange": 0.00750756358999979,
+   "standardize": 0.002670962552074343,
+   "compute": 0.0021360511088278143,
+   "combine": 0.0010867413050004871,
+   "checkpoint": 0.0
+  },
+  "note": "measured"
+ },
+ "resumed_from_instant": null,
+ "alarms": [],
+ "memory": {
+  "per_rank": [
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2619871232,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2611789824,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2614280192,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2610233344,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2629292032,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2607943680,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2613927936,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2612346880,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2625630208,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2625294336,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2612731904,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2616672256,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2613334016,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2612981760,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2609655808,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2610974720,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2621063168,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2609643520,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2625441792,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2624536576,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2611236864,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2614329344,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2623713280,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2613399552,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2613035008,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2615791616,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2610364416,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2627944448,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2613768192,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2615263232,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2623131648,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2614009856,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2609422336,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2616123392,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2612445184,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2611740672,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2614845440,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2608177152,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2616623104,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2619424768,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2611564544,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2612707328,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2626957312,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2619813888,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2623627264,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2627145728,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2616541184,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2614620160,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2612514816,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2616655872,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2613420032,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2614226944,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2619052032,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2605723648,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2606526464,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2607521792,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2604937216,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2609549312,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2613870592,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2605002752,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2607341568,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2612035584,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2605809664,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 2607570944,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 1109766144,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 1109954560,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 1112313856,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 1112199168,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 1110437888,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 1117724672,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 1112784896,
+    "gpu_pool_bytes": 129125376
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 1108643840,
+    "gpu_pool_bytes": 129125376
+   }
+  ],
+  "max_block_bytes": 74352080,
+  "max_rss_bytes": 2629292032
+ },
+ "layout": {
+  "R": 288,
+  "nparts": 72,
+  "processes": 72,
+  "virtual": false,
+  "values_held": 842400,
+  "D": 842400
+ }
+}

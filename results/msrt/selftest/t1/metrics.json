@@ -1,0 +1,52 @@
+{
+ "setup_s": 0.3005062169395387,
+ "store_build_s": 0.18134504789486527,
+ "latency": {
+  "instants": 12,
+  "tau_s": 59.178082191780824,
+  "L_s": 59.178082191780824,
+  "lag_p50_s": 0.006696192431263626,
+  "lag_p90_s": 0.007859447714872658,
+  "lag_p99_s": 0.012597860756795856,
+  "lag_max_s": 0.013172297040000558,
+  "service_mean_s": 0.006232689930281292,
+  "service_p99_s": 0.012597860756795856,
+  "lag_growth_s": -0.001262623118236661,
+  "utilization": 0.00010532091780336441,
+  "sustainable_sypd_mean": 9494.79002705819,
+  "sustainable_sypd_p99": 4697.470732073101,
+  "real_time": true,
+  "verdict": "real time",
+  "stage_mean_s": {
+   "read": 0.002688881824724376,
+   "pack": 0.0008485533180646598,
+   "wait": 6.769939015309016e-07,
+   "exchange": 4.0150616162767015e-05,
+   "standardize": 0.0010539587819948792,
+   "compute": 0.0013879981124773622,
+   "combine": 0.00011081380459169547,
+   "checkpoint": 0.0
+  },
+  "note": "unpaced: service measured, lag from queue model"
+ },
+ "resumed_from_instant": null,
+ "alarms": [],
+ "memory": {
+  "per_rank": [
+   {
+    "block_bytes": 31684608,
+    "rss_bytes": 196624384
+   }
+  ],
+  "max_block_bytes": 31684608,
+  "max_rss_bytes": 196624384
+ },
+ "layout": {
+  "R": 72,
+  "nparts": 1,
+  "processes": 1,
+  "virtual": false,
+  "values_held": 57408,
+  "D": 33696
+ }
+}

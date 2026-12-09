@@ -1,0 +1,65 @@
+{
+ "source": "synthetic",
+ "index": null,
+ "clim": null,
+ "staged": null,
+ "tier": "memory",
+ "stream_start_year": 2011,
+ "pool_years": [
+  2001,
+  2005
+ ],
+ "pool": 128,
+ "nlat": 36,
+ "nlon": 72,
+ "nchan": 13,
+ "synthetic_phi": 0.9,
+ "inject": [
+  {
+   "start": 300,
+   "lat": [
+    0,
+    30
+   ],
+   "lon": [
+    210,
+    240
+   ],
+   "shift": 1.0
+  }
+ ],
+ "members": 4,
+ "member_offset_days": 365,
+ "readers": 1,
+ "sypd": 1.0,
+ "frames_per_year": 1460,
+ "paced": false,
+ "instants": 600,
+ "warmup": 2,
+ "lag_bound": null,
+ "region_deg": 30.0,
+ "halo": 2,
+ "virtual_ranks": 1,
+ "virtual_ranks_per_node": 4,
+ "detectors": [
+  "regional_full",
+  "regional_means",
+  "global_full",
+  "global_means"
+ ],
+ "ref_pairs": 1,
+ "kappa": 0.25,
+ "params": "$SCRATCH/eamv3_cpd/msrt/selftest/cal_halo/params.npz",
+ "false_alarms_per_year": 1.0,
+ "timing_only": false,
+ "pool_batch": 32,
+ "sigma_pairs": 400,
+ "device": "cpu",
+ "seed": 0,
+ "out": "$SCRATCH/eamv3_cpd/msrt/selftest",
+ "tag": "t3_halo",
+ "checkpoint_every": 0,
+ "resume": null,
+ "fail_at": -1,
+ "profile_barriers": false
+}

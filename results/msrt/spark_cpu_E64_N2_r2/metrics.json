@@ -1,0 +1,41 @@
+{
+ "latency": {
+  "instants": 200,
+  "tau_s": 59.178082191780824,
+  "L_s": 59.178082191780824,
+  "lag_p50_s": 0.9903694214881398,
+  "lag_p90_s": 1.1167138656019233,
+  "lag_p99_s": 1.2204514148097947,
+  "lag_max_s": 1.2670979760587215,
+  "service_mean_s": 1.004200731877936,
+  "service_p99_s": 1.2204514148097947,
+  "lag_growth_s": -0.004868422518484294,
+  "utilization": 0.01696913273775216,
+  "sustainable_sypd_mean": 58.930530832329765,
+  "sustainable_sypd_p99": 48.48868334591068,
+  "real_time": true,
+  "verdict": "real time",
+  "note": "Spark micro-batches, one job per update; service = half the job time per instant",
+  "stage_mean_s": {
+   "task_compute": 0.4933339631767012,
+   "spark_overhead": 0.5104638853704091,
+   "driver_combine": 0.00040288333082571625
+  }
+ },
+ "setup_s": 558.9299073999282,
+ "alarms": [],
+ "layout": {
+  "R": 288,
+  "nparts": 144,
+  "processes": 144,
+  "virtual": false,
+  "D": 842400
+ },
+ "spark": {
+  "master": "spark://nidXXXXXX:7077",
+  "partitions": 144,
+  "state_bytes": 14758848000,
+  "state_rebuilds": 0,
+  "note": "MemScale on Spark: state in node memory, one job per update"
+ }
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "member": 8,
+  "instant": 79,
+  "update": 39,
+  "detector": "global_full",
+  "region": null,
+  "Z": 39.093864841892916
+ },
+ {
+  "member": 9,
+  "instant": 91,
+  "update": 45,
+  "detector": "global_full",
+  "region": null,
+  "Z": 37.78855110819848
+ },
+ {
+  "member": 11,
+  "instant": 105,
+  "update": 52,
+  "detector": "regional_full",
+  "region": 26,
+  "Z": 96.7845010399473
+ },
+ {
+  "member": 0,
+  "instant": 141,
+  "update": 70,
+  "detector": "regional_means",
+  "region": 31,
+  "Z": 101.71561158963539
+ },
+ {
+  "member": 5,
+  "instant": 161,
+  "update": 80,
+  "detector": "regional_full",
+  "region": 41,
+  "Z": 97.41632540142483
+ }
+]

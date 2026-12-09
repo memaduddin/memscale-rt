@@ -1,0 +1,336 @@
+{
+ "setup_s": 42.56371913920157,
+ "store_build_s": 11.78769330587238,
+ "latency": {
+  "instants": 200,
+  "tau_s": 59.178082191780824,
+  "L_s": 59.178082191780824,
+  "lag_p50_s": 0.059286270000484365,
+  "lag_p90_s": 0.07028898360013044,
+  "lag_p99_s": 0.07226383333045305,
+  "lag_max_s": 0.07289169499927084,
+  "service_mean_s": 0.06049191078501281,
+  "service_p99_s": 0.0722638333300074,
+  "lag_growth_s": -0.0007562939995295892,
+  "utilization": 0.0010222012702097072,
+  "sustainable_sypd_mean": 978.2809209333573,
+  "sustainable_sypd_p99": 818.9170082014907,
+  "real_time": true,
+  "verdict": "real time",
+  "stage_mean_s": {
+   "read": 3.0841770017104866e-05,
+   "pack": 0.024011147309990974,
+   "wait": 2.5133900044238545e-06,
+   "exchange": 0.03035869418500397,
+   "standardize": 0.0225141949148383,
+   "compute": 0.007658831510925665,
+   "combine": 0.006506007454993324,
+   "checkpoint": 0.0
+  },
+  "note": "unpaced: service measured, lag from queue model"
+ },
+ "resumed_from_instant": null,
+ "alarms": [],
+ "memory": {
+  "per_rank": [
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6360621056
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6358667264
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6352568320
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6359810048
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6362431488
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6361436160
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6359687168
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6364098560
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6364729344
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6357848064
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6356541440
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6362324992
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6361616384
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6361763840
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6361518080
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 6363738112
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 374185984
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 373121024
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 374992896
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 374571008
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 375119872
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 373841920
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 374890496
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 374681600
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 376639488
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 373432320
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 373051392
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 376782848
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 371994624
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 374108160
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 374644736
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 374853632
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 373485568
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 378736640
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 375898112
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 373358592
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 372826112
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 371740672
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 375390208
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 371695616
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 374587392
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 373510144
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 373227520
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 375119872
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 372416512
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 376082432
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 376954880
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 378126336
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 377516032
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 373522432
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 374943744
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 373833728
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 373022720
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 374743040
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 376352768
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 375558144
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 375758848
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 373014528
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 375742464
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 375021568
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 376246272
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 375648256
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 374087680
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 377475072
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 375898112
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 375898112
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 376918016
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 376524800
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 374542336
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 375316480
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 373186560
+   },
+   {
+    "block_bytes": 74352080,
+    "rss_bytes": 376016896
+   }
+  ],
+  "max_block_bytes": 74352080,
+  "max_rss_bytes": 6364729344
+ },
+ "layout": {
+  "R": 288,
+  "nparts": 72,
+  "processes": 72,
+  "virtual": false,
+  "values_held": 842400,
+  "D": 842400
+ }
+}

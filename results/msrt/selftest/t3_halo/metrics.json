@@ -1,0 +1,317 @@
+{
+ "setup_s": 5.368987307883799,
+ "store_build_s": 0.21027831290848553,
+ "latency": {
+  "instants": 600,
+  "tau_s": 59.178082191780824,
+  "L_s": 59.178082191780824,
+  "lag_p50_s": 0.00993623852264136,
+  "lag_p90_s": 0.010365597531199455,
+  "lag_p99_s": 0.010772757458034903,
+  "lag_max_s": 0.027898343978449702,
+  "service_mean_s": 0.008512912849352385,
+  "service_p99_s": 0.010772757458034903,
+  "lag_growth_s": 9.4072544015944e-05,
+  "utilization": 0.00014385246250063057,
+  "sustainable_sypd_mean": 6951.566783193694,
+  "sustainable_sypd_p99": 5493.308692997875,
+  "real_time": true,
+  "verdict": "real time",
+  "stage_mean_s": {
+   "read": 0.0035031217332774154,
+   "pack": 0.0013450577769738932,
+   "wait": 4.2804089995721975e-07,
+   "exchange": 6.982481145920853e-05,
+   "standardize": 0.001632747622206807,
+   "compute": 0.0017162876692600549,
+   "combine": 0.00010246658930554987,
+   "checkpoint": 0.0
+  },
+  "note": "unpaced: service measured, lag from queue model"
+ },
+ "resumed_from_instant": null,
+ "alarms": [
+  {
+   "member": 0,
+   "instant": 173,
+   "update": 86,
+   "detector": "regional_full",
+   "region": 41,
+   "Z": 34.77267954415222
+  },
+  {
+   "member": 1,
+   "instant": 321,
+   "update": 160,
+   "detector": "global_full",
+   "region": null,
+   "Z": 17.21843678282611
+  },
+  {
+   "member": 1,
+   "instant": 327,
+   "update": 163,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 35.70830282851783
+  },
+  {
+   "member": 0,
+   "instant": 349,
+   "update": 174,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 34.63126170725614
+  },
+  {
+   "member": 3,
+   "instant": 351,
+   "update": 175,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 36.8024227223573
+  },
+  {
+   "member": 2,
+   "instant": 353,
+   "update": 176,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 34.9886282796436
+  },
+  {
+   "member": 0,
+   "instant": 381,
+   "update": 190,
+   "detector": "global_means",
+   "region": null,
+   "Z": 17.28427852854392
+  },
+  {
+   "member": 1,
+   "instant": 383,
+   "update": 191,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 36.946360710883496
+  },
+  {
+   "member": 3,
+   "instant": 383,
+   "update": 191,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 38.47009405247457
+  },
+  {
+   "member": 3,
+   "instant": 391,
+   "update": 195,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 36.545194579758984
+  },
+  {
+   "member": 0,
+   "instant": 401,
+   "update": 200,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 34.64267246729125
+  },
+  {
+   "member": 1,
+   "instant": 405,
+   "update": 202,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 38.98751425317658
+  },
+  {
+   "member": 2,
+   "instant": 411,
+   "update": 205,
+   "detector": "global_full",
+   "region": null,
+   "Z": 16.28658595727643
+  },
+  {
+   "member": 2,
+   "instant": 417,
+   "update": 208,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 35.25502223355819
+  },
+  {
+   "member": 2,
+   "instant": 423,
+   "update": 211,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 39.08484576706108
+  },
+  {
+   "member": 0,
+   "instant": 429,
+   "update": 214,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 38.5770289720105
+  },
+  {
+   "member": 1,
+   "instant": 433,
+   "update": 216,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 35.01296830836519
+  },
+  {
+   "member": 3,
+   "instant": 437,
+   "update": 218,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 35.157977080547425
+  },
+  {
+   "member": 0,
+   "instant": 459,
+   "update": 229,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 34.60464771400019
+  },
+  {
+   "member": 0,
+   "instant": 477,
+   "update": 238,
+   "detector": "global_full",
+   "region": null,
+   "Z": 15.797566468889809
+  },
+  {
+   "member": 1,
+   "instant": 491,
+   "update": 245,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 36.80173924073517
+  },
+  {
+   "member": 2,
+   "instant": 493,
+   "update": 246,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 36.690663807992706
+  },
+  {
+   "member": 0,
+   "instant": 505,
+   "update": 252,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 36.54042602468626
+  },
+  {
+   "member": 0,
+   "instant": 515,
+   "update": 257,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 38.78499994075941
+  },
+  {
+   "member": 3,
+   "instant": 525,
+   "update": 262,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 35.270024239147695
+  },
+  {
+   "member": 2,
+   "instant": 553,
+   "update": 276,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 35.32924239513955
+  },
+  {
+   "member": 0,
+   "instant": 557,
+   "update": 278,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 36.05368510664451
+  },
+  {
+   "member": 1,
+   "instant": 573,
+   "update": 286,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 35.72265630136695
+  },
+  {
+   "member": 3,
+   "instant": 581,
+   "update": 290,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 35.251389615589005
+  },
+  {
+   "member": 2,
+   "instant": 589,
+   "update": 294,
+   "detector": "regional_means",
+   "region": 55,
+   "Z": 39.639458237331525
+  },
+  {
+   "member": 1,
+   "instant": 591,
+   "update": 295,
+   "detector": "global_means",
+   "region": null,
+   "Z": 17.452087587746
+  },
+  {
+   "member": 2,
+   "instant": 591,
+   "update": 295,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 35.62069207172235
+  },
+  {
+   "member": 0,
+   "instant": 595,
+   "update": 297,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 35.14904026136275
+  }
+ ],
+ "memory": {
+  "per_rank": [
+   {
+    "block_bytes": 49986432,
+    "rss_bytes": 196624384
+   }
+  ],
+  "max_block_bytes": 49986432,
+  "max_rss_bytes": 196624384
+ },
+ "layout": {
+  "R": 72,
+  "nparts": 1,
+  "processes": 1,
+  "virtual": false,
+  "values_held": 87360,
+  "D": 33696
+ }
+}

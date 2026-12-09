@@ -1,0 +1,221 @@
+{
+ "setup_s": 0.8237801881041378,
+ "store_build_s": 0.129070736002177,
+ "latency": {
+  "instants": 599,
+  "tau_s": 59.178082191780824,
+  "L_s": 59.178082191780824,
+  "lag_p50_s": 0.0037261811085045338,
+  "lag_p90_s": 0.0038145803846418858,
+  "lag_p99_s": 0.0038664547540247425,
+  "lag_max_s": 0.011042678961530328,
+  "service_mean_s": 0.0033108032458556663,
+  "service_p99_s": 0.0038664547540247425,
+  "lag_growth_s": 0.000827929237857461,
+  "utilization": 5.59464437378388e-05,
+  "sustainable_sypd_mean": 17874.23709513926,
+  "sustainable_sypd_p99": 15305.515247574038,
+  "real_time": true,
+  "verdict": "real time",
+  "stage_mean_s": {
+   "read": 0.0017272016625907364,
+   "pack": 0.0004447792195722784,
+   "wait": 3.009233064016635e-07,
+   "exchange": 2.2204934490319087e-05,
+   "standardize": 0.0005070873017645191,
+   "compute": 0.0004252233536282744,
+   "combine": 9.132254960478745e-05,
+   "checkpoint": 2.0886764773019963e-05
+  },
+  "note": "unpaced: service measured, lag from queue model"
+ },
+ "resumed_from_instant": 400,
+ "alarms": [
+  {
+   "member": 0,
+   "instant": 215,
+   "update": 107,
+   "detector": "regional_full",
+   "region": 41,
+   "Z": 32.776671355603305
+  },
+  {
+   "member": 1,
+   "instant": 235,
+   "update": 117,
+   "detector": "regional_full",
+   "region": 3,
+   "Z": 32.94166188537122
+  },
+  {
+   "member": 1,
+   "instant": 323,
+   "update": 161,
+   "detector": "global_full",
+   "region": null,
+   "Z": 16.693969754258408
+  },
+  {
+   "member": 1,
+   "instant": 329,
+   "update": 164,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 33.76824969259466
+  },
+  {
+   "member": 1,
+   "instant": 343,
+   "update": 171,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 34.918122105378174
+  },
+  {
+   "member": 0,
+   "instant": 365,
+   "update": 182,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 34.58558497517459
+  },
+  {
+   "member": 0,
+   "instant": 371,
+   "update": 185,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 32.991186234416254
+  },
+  {
+   "member": 0,
+   "instant": 383,
+   "update": 191,
+   "detector": "global_means",
+   "region": null,
+   "Z": 17.216538382657713
+  },
+  {
+   "member": 1,
+   "instant": 407,
+   "update": 203,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 32.957873407586895
+  },
+  {
+   "member": 0,
+   "instant": 427,
+   "update": 213,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 34.76428446520984
+  },
+  {
+   "member": 1,
+   "instant": 433,
+   "update": 216,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 35.82921317769932
+  },
+  {
+   "member": 0,
+   "instant": 435,
+   "update": 217,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 33.501298973568574
+  },
+  {
+   "member": 1,
+   "instant": 481,
+   "update": 240,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 32.86366638959173
+  },
+  {
+   "member": 0,
+   "instant": 487,
+   "update": 243,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 36.0521198544312
+  },
+  {
+   "member": 0,
+   "instant": 499,
+   "update": 249,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 33.83234402541012
+  },
+  {
+   "member": 0,
+   "instant": 523,
+   "update": 261,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 35.5900541267796
+  },
+  {
+   "member": 1,
+   "instant": 539,
+   "update": 269,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 35.83491729387659
+  },
+  {
+   "member": 0,
+   "instant": 563,
+   "update": 281,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 33.756616226881455
+  },
+  {
+   "member": 1,
+   "instant": 579,
+   "update": 289,
+   "detector": "regional_full",
+   "region": 43,
+   "Z": 32.74494859722023
+  },
+  {
+   "member": 0,
+   "instant": 583,
+   "update": 291,
+   "detector": "regional_means",
+   "region": 43,
+   "Z": 34.54415485896424
+  },
+  {
+   "member": 1,
+   "instant": 589,
+   "update": 294,
+   "detector": "global_means",
+   "region": null,
+   "Z": 17.03938690194675
+  }
+ ],
+ "memory": {
+  "per_rank": [
+   {
+    "block_bytes": 18032256,
+    "rss_bytes": 196624384
+   }
+  ],
+  "max_block_bytes": 18032256,
+  "max_rss_bytes": 196624384
+ },
+ "layout": {
+  "R": 72,
+  "nparts": 1,
+  "processes": 1,
+  "virtual": false,
+  "values_held": 33696,
+  "D": 33696
+ }
+}

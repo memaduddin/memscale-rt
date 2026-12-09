@@ -1,0 +1,1200 @@
+{
+ "setup_s": 47.218290218152106,
+ "store_build_s": 12.655542589956895,
+ "latency": {
+  "instants": 200,
+  "tau_s": 59.178082191780824,
+  "L_s": 59.178082191780824,
+  "lag_p50_s": 0.007441257499976928,
+  "lag_p90_s": 0.007903148100012913,
+  "lag_p99_s": 0.00837849209035994,
+  "lag_max_s": 0.008696252999470744,
+  "service_mean_s": 0.007101380004994553,
+  "service_p99_s": 0.00837849209035994,
+  "lag_growth_s": -0.00016874650009413017,
+  "utilization": 0.000120000171380695,
+  "sustainable_sypd_mean": 8333.321431913177,
+  "sustainable_sypd_p99": 7063.094594296924,
+  "real_time": true,
+  "verdict": "real time",
+  "stage_mean_s": {
+   "read": 1.2690009982634365e-05,
+   "pack": 0.0036461137149967726,
+   "wait": 1.1552650107660156e-06,
+   "exchange": 0.005509895249997498,
+   "standardize": 0.0006069960119202733,
+   "compute": 0.0004062477289699018,
+   "combine": 0.000333221240025523,
+   "checkpoint": 0.0
+  },
+  "note": "unpaced: service measured, lag from queue model"
+ },
+ "resumed_from_instant": null,
+ "alarms": [],
+ "memory": {
+  "per_rank": [
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2198274048
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2199932928
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2201931776
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2191929344
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2195001344
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2194915328
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2190413824
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2195259392
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2197209088
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2192945152
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2191343616
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2205024256
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2190213120
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2192236544
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2198155264
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 2199564288
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433102848
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 430473216
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431706112
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435384320
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433057792
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434937856
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431501312
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434008064
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432939008
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 429780992
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 429826048
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433917952
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431636480
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431702016
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 430399488
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 437063680
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433414144
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432508928
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432365568
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432369664
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 430628864
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433250304
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 430563328
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435216384
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431034368
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435785728
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431702016
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434503680
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431751168
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432173056
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 429830144
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434647040
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432988160
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433049600
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431857664
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433819648
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432173056
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435441664
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 428904448
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433733632
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 430555136
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435351552
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431009792
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433111040
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 430608384
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 440553472
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433311744
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435335168
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432508928
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432128000
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 430456832
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433356800
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433287168
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 429637632
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 430477312
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431902720
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434753536
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435187712
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432758784
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434479104
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434204672
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433823744
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434909184
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434475008
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431947776
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431742976
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434941952
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431345664
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 430891008
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 430415872
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432222208
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 430977024
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435908608
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433369088
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435003392
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 439312384
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434286592
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 439009280
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432287744
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434491392
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 429142016
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432951296
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434520064
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 436326400
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434384896
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434028544
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434024448
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 439922688
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433037312
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431394816
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435507200
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431439872
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432197632
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435306496
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433246208
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434507776
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 439255040
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431902720
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432345088
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 436441088
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 429899776
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434294784
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434388992
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434532352
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433430528
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434257920
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435421184
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434335744
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 439156736
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434147328
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 437211136
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 436908032
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431431680
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435367936
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435609600
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433922048
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 440053760
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 436699136
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433098752
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 439169024
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433045504
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433102848
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432902144
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433762304
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434421760
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432672768
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433926144
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434626560
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433229824
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 428601344
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 428056576
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432140288
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433119232
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 428994560
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 428703744
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433479680
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 428339200
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 430428160
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 436953088
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433205248
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435007488
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431112192
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432009216
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 428998656
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433954816
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435257344
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434356224
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 437153792
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 437673984
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434462720
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435474432
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431890432
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432459776
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432025600
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434053120
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432058368
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432566272
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434102272
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434950144
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431726592
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434933760
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433491968
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434556928
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434003968
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431955968
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435884032
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 430882816
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 439902208
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434343936
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433975296
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433045504
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 437211136
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 437817344
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 439533568
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432758784
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435339264
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434614272
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435032064
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434601984
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432537600
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 440463360
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433016832
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434253824
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 439246848
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432918528
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432205824
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 429809664
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434847744
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 437186560
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433344512
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 438906880
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433274880
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434114560
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 428666880
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433586176
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433246208
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432394240
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431120384
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433520640
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 437243904
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 437547008
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435441664
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431108096
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431005696
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432959488
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433487872
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431824896
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432091136
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433041408
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431411200
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434888704
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433160192
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 436895744
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435384320
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433479680
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434528256
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433504256
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435896320
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432570368
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434573312
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434864128
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 436490240
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433291264
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432947200
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433004544
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435621888
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432353280
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431644672
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432799744
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434946048
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432898048
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 439693312
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 436551680
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431329280
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433909760
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 436391936
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431173632
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431869952
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432664576
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434384896
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431775744
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433295360
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433307648
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 439197696
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433229824
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431644672
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435359744
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 437833728
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 441937920
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433737728
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433020928
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 439238656
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433434624
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435093504
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 439406592
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433577984
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432283648
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433000448
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435470336
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432508928
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434274304
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 439312384
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 434851840
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432615424
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433840128
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 436068352
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 433524736
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 430149632
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 432611328
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431357952
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 431853568
+   },
+   {
+    "block_bytes": 18026420,
+    "rss_bytes": 435761152
+   }
+  ],
+  "max_block_bytes": 18026420,
+  "max_rss_bytes": 2205024256
+ },
+ "layout": {
+  "R": 288,
+  "nparts": 288,
+  "processes": 288,
+  "virtual": false,
+  "values_held": 842400,
+  "D": 842400
+ }
+}
